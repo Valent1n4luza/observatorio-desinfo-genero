@@ -1,0 +1,58 @@
+{
+  "umbrales": {
+    "proyecto": "escenario-prueba",
+    "jaccard": 0.8,
+    "min_cuentas": 3,
+    "ventana_min": 60,
+    "min_rafaga": 5
+  },
+  "n_registros": 6,
+  "senales": [
+    {
+      "tipo": "texto_casi_identico",
+      "fuerza": "alta",
+      "ids": [
+        "7400000000000000001",
+        "7400000000000000002",
+        "7400000000000000003"
+      ],
+      "cuentas": [
+        "patriot_a",
+        "patriot_b",
+        "patriot_c"
+      ],
+      "detalle": "3 publicaciones de 3 cuentas con texto ≥80% similar"
+    },
+    {
+      "tipo": "hashtags_identicos",
+      "fuerza": "media",
+      "ids": [
+        "7400000000000000001",
+        "7400000000000000002",
+        "7400000000000000003"
+      ],
+      "cuentas": [
+        "patriot_a",
+        "patriot_b",
+        "patriot_c"
+      ],
+      "detalle": "Misma combinación de 3 hashtags: #dei #election #senate"
+    },
+    {
+      "tipo": "audio_compartido",
+      "fuerza": "media",
+      "ids": [
+        "7400000000000000001",
+        "7400000000000000002",
+        "7400000000000000003"
+      ],
+      "cuentas": [
+        "patriot_a",
+        "patriot_b",
+        "patriot_c"
+      ],
+      "detalle": "Audio original 'sonido original' usado por 3 cuentas, en 0.6 h"
+    }
+  ],
+  "advertencia": "Señales para revisión humana. Patrones similares ocurren de forma orgánica (tendencias, audios virales, plantillas). No constituyen prueba de coordinación ni de automatización."
+}

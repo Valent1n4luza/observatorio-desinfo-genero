@@ -1,0 +1,10 @@
+.env
+*.env
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+~$*
+# Datos de estudios: nunca se suben
+Observatorio-Desinformacion-Genero/
+/datos/

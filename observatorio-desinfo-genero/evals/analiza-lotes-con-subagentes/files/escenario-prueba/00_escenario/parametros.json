@@ -1,0 +1,21 @@
+{
+  "plataforma": "tiktok",
+  "busquedas": [
+    "dei hire",
+    "too emotional to lead",
+    "gender ideology schools"
+  ],
+  "hashtags": [
+    "#transvestigation"
+  ],
+  "perfiles": [],
+  "resultados_por_busqueda": 20,
+  "fecha_desde": "2026-10-01",
+  "fecha_hasta": "",
+  "idiomas_esperados": [],
+  "filtro_booleano": "(she OR her OR candidate OR teachers OR kids OR \"fact check\") AND NOT recipe",
+  "comentarios_por_video": 0,
+  "presupuesto_max_usd": 2.0,
+  "pais_proxy": "",
+  "notas": "busquedas/hashtags/perfiles: cada elemento es una búsqueda separada (OR). filtro_booleano se aplica después, localmente, sobre texto + hashtags + transcripción. Ver references/parametros.md."
+}

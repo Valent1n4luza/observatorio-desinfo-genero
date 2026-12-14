@@ -1,0 +1,21 @@
+{
+  "id": "7400000000000000002",
+  "lote": "lote_2",
+  "leido_completo": true,
+  "fuentes_leidas": ["texto", "hashtags"],
+  "relevante": true,
+  "motivo_relevancia": "Ataca a una candidata al Senado calificándola de 'diversity hire' y 'too emotional', estereotipos de género y de cuota",
+  "narrativas": [
+    {"codigo": "N01", "etiqueta": "Incompetencia / no apta",
+     "evidencia": [{"cita": "She is a diversity hire and too emotional to lead the senate!!", "fuente": "texto", "traduccion_es": "Es una contratada por diversidad y demasiado emocional para liderar el senado"}]}
+  ],
+  "narrativa_emergente": null,
+  "tipo_contenido": "ataque_sin_afirmacion_verificable",
+  "blanco": {"tipo": "candidata", "nombre": null, "es_publico": true},
+  "emociones": {"principal": "desprecio_burla", "secundarias": ["ira"], "intensidad": 2, "evidencia": "She is a diversity hire and too emotional to lead the senate!!"},
+  "recursos": ["codigo_o_eufemismo"],
+  "postura_autor": "promueve",
+  "respuesta_comentarios": {"analizado": false, "n_leidos": 0, "emocion_predominante": null, "postura_publico": null},
+  "confianza": "media",
+  "notas": "Sin transcripcion (media no descargado) ni comentarios; solo texto y hashtags. La candidata no se nombra en el registro, por eso blanco.nombre es null; se infiere candidata por 'lead the senate' y #election, #senate. 'Diversity hire' / #dei se usa como termino de cuota (posible dog whistle, ver contexto_base). Sin hecho verificable, por eso ataque_sin_afirmacion_verificable."
+}

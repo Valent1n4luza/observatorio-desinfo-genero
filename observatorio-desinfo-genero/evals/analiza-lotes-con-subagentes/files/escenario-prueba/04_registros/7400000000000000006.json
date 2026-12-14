@@ -1,0 +1,55 @@
+{
+  "id": "7400000000000000006",
+  "plataforma": "tiktok",
+  "url": "https://www.tiktok.com/@cook_lady/video/7400000000000000006",
+  "fecha_publicacion": "2026-10-24T12:00:00.000Z",
+  "autor": {
+    "usuario": "cook_lady",
+    "nombre": "Cook_Lady",
+    "verificado": false,
+    "seguidores": 1200,
+    "siguiendo": 10,
+    "videos": 40,
+    "bio": "",
+    "privado": false,
+    "id": "acook_lady"
+  },
+  "texto": "My favorite pasta recipe for election night",
+  "idioma_texto": "en",
+  "hashtags": [
+    "recipe"
+  ],
+  "menciones": [],
+  "audio": {
+    "id": "m4",
+    "nombre": "x",
+    "autor": "cook_lady",
+    "original": true
+  },
+  "metricas": {
+    "reproducciones": 5000,
+    "likes": 500,
+    "compartidos": 5,
+    "comentarios": 3,
+    "guardados": 1
+  },
+  "duracion_s": 30,
+  "es_anuncio": false,
+  "es_patrocinado": false,
+  "es_slideshow": false,
+  "origen_busquedas": [
+    "dei hire"
+  ],
+  "transcripcion": null,
+  "estado_media": "no_descargado",
+  "comentarios": [],
+  "fuente": {
+    "archivo_crudo": "tiktok_20261113_000000_TEST.json"
+  },
+  "filtro": {
+    "estado": "excluido",
+    "motivo": "no cumple filtro_booleano",
+    "terminos_hallados": [],
+    "expresion": "(she OR her OR candidate OR teachers OR kids OR \"fact check\") AND NOT recipe"
+  }
+}

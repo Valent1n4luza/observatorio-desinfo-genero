@@ -1,0 +1,60 @@
+{
+  "id": "7400000000000000001",
+  "plataforma": "tiktok",
+  "url": "https://www.tiktok.com/@patriot_a/video/7400000000000000001",
+  "fecha_publicacion": "2026-10-20T14:00:00.000Z",
+  "autor": {
+    "usuario": "patriot_a",
+    "nombre": "Patriot_A",
+    "verificado": false,
+    "seguidores": 1200,
+    "siguiendo": 10,
+    "videos": 40,
+    "bio": "",
+    "privado": false,
+    "id": "apatriot_a"
+  },
+  "texto": "She is a diversity hire and too emotional to lead the senate #dei #election",
+  "idioma_texto": "en",
+  "hashtags": [
+    "dei",
+    "election",
+    "senate"
+  ],
+  "menciones": [],
+  "audio": {
+    "id": "m1",
+    "nombre": "sonido original",
+    "autor": "patriot_a",
+    "original": true
+  },
+  "metricas": {
+    "reproducciones": 5000,
+    "likes": 500,
+    "compartidos": 5,
+    "comentarios": 3,
+    "guardados": 1
+  },
+  "duracion_s": 30,
+  "es_anuncio": false,
+  "es_patrocinado": false,
+  "es_slideshow": false,
+  "origen_busquedas": [
+    "dei hire",
+    "too emotional to lead"
+  ],
+  "transcripcion": null,
+  "estado_media": "no_descargado",
+  "comentarios": [],
+  "fuente": {
+    "archivo_crudo": "tiktok_20261113_000000_TEST.json"
+  },
+  "filtro": {
+    "estado": "incluido",
+    "motivo": null,
+    "terminos_hallados": [
+      "she"
+    ],
+    "expresion": "(she OR her OR candidate OR teachers OR kids OR \"fact check\") AND NOT recipe"
+  }
+}

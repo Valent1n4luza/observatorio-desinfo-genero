@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Observatorio · __TITULO__</title>
+<style>
+:root{
+  --bg:#faf8fc; --panel:#ffffff; --ink:#1d1526; --muted:#6b5f78; --line:#e7e0ee;
+  --violeta:#6d28d9; --violeta-s:#ede7fb; --magenta:#be185d; --magenta-s:#fbe7f0;
+  --ambar:#b45309; --ambar-s:#fdf1e0; --verde:#047857; --verde-s:#e3f5ee; --azul:#1d4ed8; --azul-s:#e6edfc;
+  --rojo:#b91c1c; --rojo-s:#fde8e8; --on-acc:#ffffff;
+  --emo-ira:#dc2626; --emo-miedo:#7c3aed; --emo-asco:#65a30d; --emo-desprecio_burla:#ea580c; --emo-tristeza:#2563eb;
+  --emo-alegria_orgullo:#ca8a04; --emo-sorpresa:#0891b2; --emo-esperanza:#059669; --emo-neutral:#94a3b8;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#130e19; --panel:#1c1524; --ink:#f1ebf7; --muted:#a99bb8; --line:#2f2539;
+  --violeta:#a78bfa; --violeta-s:#2a1f40; --magenta:#f472b6; --magenta-s:#3a1a2b; --ambar:#fbbf24; --ambar-s:#33260f;
+  --verde:#34d399; --verde-s:#0f2b22; --azul:#93b4fd; --azul-s:#16213d; --rojo:#f87171; --rojo-s:#3a1717; --on-acc:#130e19;
+}}
+:root[data-theme="dark"]{
+  --bg:#130e19; --panel:#1c1524; --ink:#f1ebf7; --muted:#a99bb8; --line:#2f2539;
+  --violeta:#a78bfa; --violeta-s:#2a1f40; --magenta:#f472b6; --magenta-s:#3a1a2b; --ambar:#fbbf24; --ambar-s:#33260f;
+  --verde:#34d399; --verde-s:#0f2b22; --azul:#93b4fd; --azul-s:#16213d; --rojo:#f87171; --rojo-s:#3a1717; --on-acc:#130e19;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:40px 16px 24px;max-width:1180px;margin:auto}
+.kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--magenta);font-weight:700}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.15;margin:.3em 0 .2em;letter-spacing:-.01em}
+.sub{color:var(--muted);max-width:70ch}
+.toolbar{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.toolbar button{border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:6px 14px;border-radius:999px;cursor:pointer;font:inherit;font-size:13px}
+.toolbar button[aria-pressed="true"]{background:var(--violeta);color:var(--on-acc);border-color:var(--violeta)}
+main{max-width:1180px;margin:auto;padding:0 16px 64px;display:grid;gap:16px;grid-template-columns:repeat(12,1fr)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;grid-column:span 12;min-width:0}
+.panel h2{font-size:15px;margin:0 0 4px;display:flex;align-items:center;gap:8px}
+.panel h2::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--acc,var(--violeta))}
+.panel .nota{color:var(--muted);font-size:13px;margin:0 0 14px}
+.s6{grid-column:span 6}.s4{grid-column:span 4}.s8{grid-column:span 8}
+@media (max-width:820px){.s6,.s4,.s8{grid-column:span 12}}
+.embudo{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.paso{border-radius:12px;padding:14px;background:var(--violeta-s)}
+.paso b{display:block;font-size:28px;font-variant-numeric:tabular-nums;line-height:1.1}
+.paso span{font-size:12px;color:var(--muted)}
+.paso:nth-child(2){background:var(--azul-s)}.paso:nth-child(3){background:var(--ambar-s)}
+.paso:nth-child(4){background:var(--verde-s)}.paso:nth-child(5){background:var(--magenta-s)}
+.barras{display:grid;gap:8px}
+.barra{display:grid;grid-template-columns:minmax(120px,38%) 1fr 64px;gap:10px;align-items:center;font-size:13px}
+.barra .pista{background:var(--line);border-radius:6px;height:14px;overflow:hidden}
+.barra .rel{height:100%;border-radius:6px;background:var(--c,var(--violeta))}
+.barra .v{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{padding:4px 10px;border-radius:999px;font-size:12px;background:var(--violeta-s)}
+.tabla{width:100%;border-collapse:collapse;font-size:13px}
+.tabla th,.tabla td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.tabla th{color:var(--muted);font-weight:600}
+.fuerza{font-size:11px;padding:2px 8px;border-radius:999px;font-weight:600}
+.f-alta{background:var(--rojo-s);color:var(--rojo)}.f-media{background:var(--ambar-s);color:var(--ambar)}.f-baja{background:var(--azul-s);color:var(--azul)}
+.ok{color:var(--verde)}.mal{color:var(--rojo)}
+.prosa{max-width:75ch}
+.prosa h2{font-size:22px;margin:1.4em 0 .4em}.prosa h3{font-size:18px;margin:1.2em 0 .3em}
+.prosa blockquote{margin:.8em 0;padding:8px 14px;border-left:4px solid var(--magenta);background:var(--magenta-s);border-radius:0 8px 8px 0}
+.prosa a{color:var(--violeta)}
+.scroll{overflow-x:auto}
+footer{max-width:1180px;margin:auto;padding:0 16px 40px;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker" data-i18n="kicker">Observatorio de desinformación de género</div>
+  <h1 id="titulo"></h1>
+  <p class="sub" data-i18n="sub">Panel generado a partir de los datos consolidados del escenario. Todos los porcentajes indican su base (n). Las señales de coordinación son indicios para revisión, no pruebas.</p>
+  <div class="toolbar">
+    <button data-lang="es" aria-pressed="true">Español</button>
+    <button data-lang="en" aria-pressed="false">English</button>
+    <button id="tema" aria-label="Cambiar tema">◐</button>
+  </div>
+</header>
+<main id="app"></main>
+<footer data-i18n="footer">Datos originales, transcripciones, análisis por registro y bitácora disponibles en las carpetas del escenario para auditoría y réplica.</footer>
+<script>
+const D = __DATOS__;
+const R = D.resumen;
+let L = "es";
+const T = {
+  es:{kicker:"Observatorio de desinformación de género",
+      sub:"Panel generado a partir de los datos consolidados del escenario. Todos los porcentajes indican su base (n). Las señales de coordinación son indicios para revisión, no pruebas.",
+      footer:"Datos originales, transcripciones, análisis por registro y bitácora disponibles en las carpetas del escenario para auditoría y réplica.",
+      embudo:"Embudo de datos", embudoN:"De lo recolectado a lo analizado: cuánto se leyó realmente.",
+      unicos:"publicaciones únicas", incl:"pasan el filtro", trans:"con transcripción", anal:"analizadas íntegras", rel:"relevantes",
+      narr:"Narrativas", narrN:"Publicaciones relevantes con cada narrativa (una puede tener varias).",
+      emo:"Emocionalidad", emoN:"Emoción principal que el contenido expresa o busca provocar.",
+      tipo:"Tipo de contenido", tipoN:"Sobre todas las publicaciones analizadas.",
+      blancos:"A quién se ataca", blancosN:"Tipo de blanco y personas públicas más mencionadas.",
+      recursos:"Recursos y tácticas", coord:"Señales de coordinación", coordN:"Patrones repetidos entre cuentas distintas. Requieren revisión humana.",
+      audit:"Calidad y auditoría", auditN:"Cobertura por subagente, verificación automática de citas y acuerdo con revisión humana.",
+      lote:"Lote", asig:"Asignados", analiz:"Analizados", citas:"Citas verificadas", acuerdo:"Acuerdo humano",
+      sinAcuerdo:"Aún sin auditoría humana.", reporte:"Reporte", tipoS:"Tipo", fuerza:"Fuerza", detalle:"Detalle",
+      sinCoord:"No se detectaron señales con los umbrales usados.", de:"de", met:"Metodología",
+      costo:"Costo Apify", modelo:"Transcripción", filtro:"Filtro"},
+  en:{kicker:"Gender disinformation observatory",
+      sub:"Dashboard built from the scenario's consolidated data. Every percentage states its base (n). Coordination signals are leads for review, not proof.",
+      footer:"Raw data, transcripts, per-record analyses and the activity log are available in the scenario folders for audit and replication.",
+      embudo:"Data funnel", embudoN:"From collected to analyzed: how much was actually read.",
+      unicos:"unique posts", incl:"pass the filter", trans:"transcribed", anal:"fully analyzed", rel:"relevant",
+      narr:"Narratives", narrN:"Relevant posts containing each narrative (a post can have several).",
+      emo:"Emotionality", emoN:"Main emotion the content expresses or seeks to provoke.",
+      tipo:"Content type", tipoN:"Across all analyzed posts.",
+      blancos:"Who is targeted", blancosN:"Target type and most-mentioned public figures.",
+      recursos:"Devices and tactics", coord:"Coordination signals", coordN:"Repeated patterns across distinct accounts. Require human review.",
+      audit:"Quality and audit", auditN:"Coverage per sub-agent, automatic quote verification and agreement with human review.",
+      lote:"Batch", asig:"Assigned", analiz:"Analyzed", citas:"Verified quotes", acuerdo:"Human agreement",
+      sinAcuerdo:"No human audit yet.", reporte:"Report", tipoS:"Type", fuerza:"Strength", detalle:"Detail",
+      sinCoord:"No signals detected with the thresholds used.", de:"of", met:"Methodology",
+      costo:"Apify cost", modelo:"Transcription", filtro:"Filter"}
+};
+const EMO_EN={ira:"anger",miedo:"fear",asco:"disgust",desprecio_burla:"contempt / mockery",tristeza:"sadness",alegria_orgullo:"joy / pride",sorpresa:"surprise",esperanza:"hope",neutral:"neutral"};
+const NARR_EN={N01:"Incompetence / unfit",N02:"Sexualization & body",N03:"Morality & private life",N04:"Gender identity questioned",N05:"\"Gender ideology\" & children",N06:"Reproductive rights falsehoods",N07:"Feminism as threat/conspiracy",N08:"Trans people as threat",N09:"Puppet / controlled",N10:"Denial of gender violence",N11:"Electoral illegitimacy (gendered)",N12:"Intersectional",N13:"Threats & incitement",N14:"Ageism & cognitive capacity",N15:"Criminalization & corruption",N16:"Digital vicarious violence",N17:"Generic misogynist slur",N18:"LGBTIQ+phobia",N19:"Dehumanization via \"she is AI\" accusation",N99:"Emerging"};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const t=k=>T[L][k]||k;
+const lab=s=>L==="en"?(EMO_EN[s]||String(s).replaceAll("_"," ")):String(s).replaceAll("_"," ");
+function barras(items,{label,valor,pct,color}){
+  const max=Math.max(1,...items.map(valor));
+  return `<div class="barras">${items.map(i=>`<div class="barra"><span>${esc(label(i))}</span>
+   <div class="pista"><div class="rel" style="width:${100*valor(i)/max}%;--c:${color?color(i):"var(--violeta)"}"></div></div>
+   <span class="v">${valor(i)}${pct?` · ${pct(i)}%`:""}</span></div>`).join("")}</div>`;
+}
+function panel(cls,acc,titulo,nota,cuerpo){return `<section class="panel ${cls}" style="--acc:${acc}"><h2>${titulo}</h2>${nota?`<p class="nota">${nota}</p>`:""}${cuerpo}</section>`}
+function render(){
+  document.documentElement.lang=L;
+  document.querySelectorAll("[data-i18n]").forEach(e=>e.textContent=t(e.dataset.i18n));
+  document.getElementById("titulo").textContent=R.escenario;
+  const E=R.embudo, nr=E.relevantes;
+  let h="";
+  h+=panel("","var(--violeta)",t("embudo"),t("embudoN"),`<div class="embudo">
+    <div class="paso"><b>${E.registros_unicos}</b><span>${t("unicos")}</span></div>
+    <div class="paso"><b>${E.incluidos_filtro}</b><span>${t("incl")}</span></div>
+    <div class="paso"><b>${E.con_transcripcion}</b><span>${t("trans")}</span></div>
+    <div class="paso"><b>${E.analizados_validos}</b><span>${t("anal")} (${E.pct_analizado_de_incluidos}%)</span></div>
+    <div class="paso"><b>${nr}</b><span>${t("rel")}</span></div></div>`);
+  h+=panel("s8","var(--magenta)",t("narr"),`${t("narrN")} n = ${nr}`,
+    barras(R.narrativas,{label:i=>`${i.codigo} · ${L==="en"?(NARR_EN[i.codigo]||i.etiqueta):i.etiqueta}`,valor:i=>i.n,pct:i=>i.pct_relevantes,color:()=>"var(--magenta)"}));
+  h+=panel("s4","var(--ambar)",t("emo"),`${t("emoN")} n = ${nr}`,
+    barras(R.emociones,{label:i=>lab(i.emocion),valor:i=>i.n,pct:i=>i.pct_relevantes,color:i=>`var(--emo-${i.emocion},var(--ambar))`}));
+  h+=panel("s6","var(--azul)",t("tipo"),`${t("tipoN")} n = ${E.analizados_validos}`,
+    barras(R.tipo_contenido,{label:i=>lab(i.tipo),valor:i=>i.n,pct:i=>i.pct_analizados,color:()=>"var(--azul)"}));
+  h+=panel("s6","var(--rojo)",t("blancos"),t("blancosN"),
+    barras(R.blancos_tipo,{label:i=>lab(i.tipo),valor:i=>i.n,color:()=>"var(--rojo)"})+
+    `<div class="chips" style="margin-top:14px">${R.blancos_publicos.map(b=>`<span class="chip">${esc(b.nombre)} · ${b.n}</span>`).join("")}</div>`);
+  h+=panel("s6","var(--verde)",t("recursos"),`n = ${nr}`,
+    barras(R.recursos.slice(0,10),{label:i=>lab(i.recurso),valor:i=>i.n,pct:i=>i.pct_relevantes,color:()=>"var(--verde)"}));
+  const C=D.coordinacion||[];
+  h+=panel("s6","var(--ambar)",t("coord"),t("coordN"),C.length?`<div class="scroll"><table class="tabla"><tr><th>${t("tipoS")}</th><th>${t("fuerza")}</th><th>${t("detalle")}</th></tr>
+    ${C.slice(0,12).map(s=>`<tr><td>${lab(s.tipo)}</td><td><span class="fuerza f-${s.fuerza}">${s.fuerza}</span></td><td>${esc(s.detalle)}</td></tr>`).join("")}</table></div>`:`<p>${t("sinCoord")}</p>`);
+  const ci=R.citas||{}, A=D.acuerdo, M=R.metodologia||{};
+  h+=panel("","var(--violeta)",t("audit"),t("auditN"),`<div class="scroll"><table class="tabla"><tr><th>${t("lote")}</th><th>${t("asig")}</th><th>${t("analiz")}</th><th>%</th></tr>
+    ${R.cobertura_por_lote.map(c=>`<tr><td>${c.lote}</td><td>${c.asignados}</td><td>${c.analizados_validos}</td><td class="${c.pct>=100?"ok":"mal"}">${c.pct}%</td></tr>`).join("")}</table></div>
+    <p><strong>${t("citas")}:</strong> ${(ci.verificada||0)+(ci.aproximada||0)} ${t("de")} ${ci.total||0} (${ci.pct_verificadas??0}%)${ci.no_encontrada?` · <span class="mal">${ci.no_encontrada} ✗</span>`:""}</p>
+    <p><strong>${t("acuerdo")}:</strong> ${A?Object.entries(A).map(([k,v])=>`${k.replace("acuerdo_","")} ${v.pct_acuerdo}% (n=${v.revisados})`).join(" · "):t("sinAcuerdo")}</p>
+    <p><strong>${t("costo")}:</strong> US$${M.costo_total_usd??"?"} · <strong>${t("modelo")}:</strong> ${esc(M.transcripcion?.modelo||"—")} · <strong>${t("filtro")}:</strong> <code>${esc(M.filtro||"—")}</code></p>`);
+  if(D.textos[L]) h+=panel("","var(--magenta)",t("reporte"),"",`<div class="prosa">${D.textos[L]}</div>`);
+  document.getElementById("app").innerHTML=h;
+}
+document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{L=b.dataset.lang;document.querySelectorAll("[data-lang]").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
+document.getElementById("tema").onclick=()=>{const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=dark?"light":"dark"};
+render();
+</script>
+</body>
+</html>

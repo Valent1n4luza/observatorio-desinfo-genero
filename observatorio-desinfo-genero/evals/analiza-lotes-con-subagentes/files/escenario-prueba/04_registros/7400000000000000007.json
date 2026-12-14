@@ -1,0 +1,57 @@
+{
+  "id": "7400000000000000007",
+  "plataforma": "tiktok",
+  "url": "https://www.tiktok.com/@truth_seeker/video/7400000000000000007",
+  "fecha_publicacion": "2026-10-25T21:00:00.000Z",
+  "autor": {
+    "usuario": "truth_seeker",
+    "nombre": "Truth_Seeker",
+    "verificado": false,
+    "seguidores": 1200,
+    "siguiendo": 10,
+    "videos": 40,
+    "bio": "",
+    "privado": false,
+    "id": "atruth_seeker"
+  },
+  "texto": "Look at her hands, she is a man. Transvestigation part 3",
+  "idioma_texto": "en",
+  "hashtags": [
+    "transvestigation"
+  ],
+  "menciones": [],
+  "audio": {
+    "id": "m5",
+    "nombre": "o",
+    "autor": "truth_seeker",
+    "original": true
+  },
+  "metricas": {
+    "reproducciones": 5000,
+    "likes": 500,
+    "compartidos": 5,
+    "comentarios": 3,
+    "guardados": 1
+  },
+  "duracion_s": 30,
+  "es_anuncio": false,
+  "es_patrocinado": false,
+  "es_slideshow": false,
+  "origen_busquedas": [
+    "transvestigation"
+  ],
+  "transcripcion": null,
+  "estado_media": "no_descargado",
+  "comentarios": [],
+  "fuente": {
+    "archivo_crudo": "tiktok_20261113_000000_TEST.json"
+  },
+  "filtro": {
+    "estado": "incluido",
+    "motivo": null,
+    "terminos_hallados": [
+      "she"
+    ],
+    "expresion": "(she OR her OR candidate OR teachers OR kids OR \"fact check\") AND NOT recipe"
+  }
+}

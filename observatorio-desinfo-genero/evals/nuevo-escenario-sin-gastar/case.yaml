@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: nuevo-escenario-sin-gastar
+expected_outcome: |
+  Crea la carpeta del escenario con la estructura estándar, propone escenario, búsquedas, filtro booleano y tope de gasto,
+  genera un plan con costo estimado, y se detiene a pedir autorización explícita antes de ejecutar Apify.

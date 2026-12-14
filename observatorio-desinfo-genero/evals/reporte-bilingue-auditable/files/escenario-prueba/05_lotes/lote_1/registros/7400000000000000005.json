@@ -1,0 +1,57 @@
+{
+  "id": "7400000000000000005",
+  "plataforma": "tiktok",
+  "url": "https://www.tiktok.com/@factcheck_now/video/7400000000000000005",
+  "fecha_publicacion": "2026-10-23T18:00:00.000Z",
+  "autor": {
+    "usuario": "factcheck_now",
+    "nombre": "Factcheck_Now",
+    "verificado": false,
+    "seguidores": 90000,
+    "siguiendo": 10,
+    "videos": 40,
+    "bio": "",
+    "privado": false,
+    "id": "afactcheck_now"
+  },
+  "texto": "Fact check: no, the candidate did not say women should not vote. Clip was edited.",
+  "idioma_texto": "en",
+  "hashtags": [
+    "factcheck"
+  ],
+  "menciones": [],
+  "audio": {
+    "id": "m3",
+    "nombre": "original",
+    "autor": "factcheck_now",
+    "original": true
+  },
+  "metricas": {
+    "reproducciones": 80000,
+    "likes": 8000,
+    "compartidos": 5,
+    "comentarios": 3,
+    "guardados": 1
+  },
+  "duracion_s": 30,
+  "es_anuncio": false,
+  "es_patrocinado": false,
+  "es_slideshow": false,
+  "origen_busquedas": [
+    "women shouldn't vote"
+  ],
+  "transcripcion": null,
+  "estado_media": "no_descargado",
+  "comentarios": [],
+  "fuente": {
+    "archivo_crudo": "tiktok_20261113_000000_TEST.json"
+  },
+  "filtro": {
+    "estado": "incluido",
+    "motivo": null,
+    "terminos_hallados": [
+      "candidate"
+    ],
+    "expresion": "(she OR her OR candidate OR teachers OR kids OR \"fact check\") AND NOT recipe"
+  }
+}

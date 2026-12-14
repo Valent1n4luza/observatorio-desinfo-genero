@@ -1,0 +1,26 @@
+{
+  "acuerdo_relevancia": {
+    "revisados": 4,
+    "si": 4,
+    "parcial": 0,
+    "pct_acuerdo": 100.0
+  },
+  "acuerdo_narrativas": {
+    "revisados": 4,
+    "si": 3,
+    "parcial": 1,
+    "pct_acuerdo": 87.5
+  },
+  "acuerdo_emocion": {
+    "revisados": 4,
+    "si": 4,
+    "parcial": 0,
+    "pct_acuerdo": 100.0
+  },
+  "acuerdo_tipo": {
+    "revisados": 4,
+    "si": 3,
+    "parcial": 0,
+    "pct_acuerdo": 75.0
+  }
+}

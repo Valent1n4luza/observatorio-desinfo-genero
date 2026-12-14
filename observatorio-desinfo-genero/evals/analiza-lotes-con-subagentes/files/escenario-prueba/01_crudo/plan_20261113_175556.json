@@ -1,0 +1,34 @@
+{
+  "actor": "clockworks/tiktok-scraper",
+  "entrada": {
+    "resultsPerPage": 20,
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadSlideshowImages": false,
+    "excludePinnedPosts": false,
+    "searchQueries": [
+      "dei hire",
+      "too emotional to lead",
+      "gender ideology schools"
+    ],
+    "hashtags": [
+      "transvestigation"
+    ],
+    "oldestPostDateUnified": "2026-10-01"
+  },
+  "fuentes": 4,
+  "max_resultados": 80,
+  "max_comentarios": 0,
+  "costo_estimado_max_usd": 0.177,
+  "presupuesto_total_usd": 2.0,
+  "gastado_previo_usd": 0,
+  "disponible_usd": 2.0,
+  "tope_duro_usd": 0.177,
+  "precios_referencia": {
+    "resultado": 0.0017,
+    "comentario": 0.0017,
+    "margen": 1.3
+  },
+  "supera_presupuesto": false,
+  "creado": "2026-11-13T17:55:56"
+}

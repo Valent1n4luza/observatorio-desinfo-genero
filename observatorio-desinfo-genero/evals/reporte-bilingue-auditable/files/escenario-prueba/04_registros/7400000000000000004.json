@@ -1,0 +1,58 @@
+{
+  "id": "7400000000000000004",
+  "plataforma": "tiktok",
+  "url": "https://www.tiktok.com/@mom_watch/video/7400000000000000004",
+  "fecha_publicacion": "2026-10-22T09:00:00.000Z",
+  "autor": {
+    "usuario": "mom_watch",
+    "nombre": "Mom_Watch",
+    "verificado": false,
+    "seguidores": 1200,
+    "siguiendo": 10,
+    "videos": 40,
+    "bio": "",
+    "privado": false,
+    "id": "amom_watch"
+  },
+  "texto": "Teachers are pushing gender ideology on our kids, wake up parents",
+  "idioma_texto": "en",
+  "hashtags": [
+    "genderideology",
+    "parents"
+  ],
+  "menciones": [],
+  "audio": {
+    "id": "m2",
+    "nombre": "viral beat",
+    "autor": "mom_watch",
+    "original": false
+  },
+  "metricas": {
+    "reproducciones": 5000,
+    "likes": 500,
+    "compartidos": 5,
+    "comentarios": 3,
+    "guardados": 1
+  },
+  "duracion_s": 30,
+  "es_anuncio": false,
+  "es_patrocinado": false,
+  "es_slideshow": false,
+  "origen_busquedas": [
+    "gender ideology schools"
+  ],
+  "transcripcion": null,
+  "estado_media": "no_descargado",
+  "comentarios": [],
+  "fuente": {
+    "archivo_crudo": "tiktok_20261113_000000_TEST.json"
+  },
+  "filtro": {
+    "estado": "incluido",
+    "motivo": null,
+    "terminos_hallados": [
+      "teachers"
+    ],
+    "expresion": "(she OR her OR candidate OR teachers OR kids OR \"fact check\") AND NOT recipe"
+  }
+}

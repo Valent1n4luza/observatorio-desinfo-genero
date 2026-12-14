@@ -1,0 +1,217 @@
+{
+  "escenario": "prueba-eeuu-candidatas",
+  "embudo": {
+    "registros_unicos": 8,
+    "incluidos_filtro": 6,
+    "excluidos_filtro": 2,
+    "con_transcripcion": 0,
+    "asignados_a_lotes": 6,
+    "analizados_validos": 6,
+    "leidos_completos": 6,
+    "relevantes": 6,
+    "pct_analizado_de_incluidos": 100.0
+  },
+  "cobertura_por_lote": [
+    {
+      "lote": "lote_1",
+      "asignados": 3,
+      "analizados_validos": 3,
+      "leidos_completos": 3,
+      "faltantes": 0,
+      "pct": 100.0,
+      "resumen_lote": true
+    },
+    {
+      "lote": "lote_2",
+      "asignados": 3,
+      "analizados_validos": 3,
+      "leidos_completos": 3,
+      "faltantes": 0,
+      "pct": 100.0,
+      "resumen_lote": true
+    }
+  ],
+  "problemas": [],
+  "citas": {
+    "total": 6,
+    "verificada": 5,
+    "no_encontrada": 1,
+    "pct_verificadas": 83.3
+  },
+  "narrativas": [
+    {
+      "codigo": "N01",
+      "etiqueta": "Incompetencia / no apta",
+      "n": 3,
+      "pct_relevantes": 50.0,
+      "promueve": 3,
+      "desmiente": 0,
+      "otras_posturas": 0,
+      "reproducciones": 15000,
+      "ejemplos": [
+        "7400000000000000001",
+        "7400000000000000003",
+        "7400000000000000002"
+      ]
+    },
+    {
+      "codigo": "N05",
+      "etiqueta": "\"Ideología de género\" y niñez",
+      "n": 1,
+      "pct_relevantes": 16.7,
+      "promueve": 1,
+      "desmiente": 0,
+      "otras_posturas": 0,
+      "reproducciones": 5000,
+      "ejemplos": [
+        "7400000000000000004"
+      ]
+    },
+    {
+      "codigo": "N04",
+      "etiqueta": "Identidad de género cuestionada",
+      "n": 1,
+      "pct_relevantes": 16.7,
+      "promueve": 1,
+      "desmiente": 0,
+      "otras_posturas": 0,
+      "reproducciones": 5000,
+      "ejemplos": [
+        "7400000000000000007"
+      ]
+    }
+  ],
+  "narrativas_emergentes": [
+    {
+      "id": "7400000000000000005",
+      "descripcion": "Atribución falsa a una candidata de que 'las mujeres no deberían votar' mediante clip editado (narrativa desmentida por este registro, no promovida)"
+    }
+  ],
+  "emociones": [
+    {
+      "emocion": "desprecio_burla",
+      "n": 4,
+      "pct_relevantes": 66.7
+    },
+    {
+      "emocion": "neutral",
+      "n": 1,
+      "pct_relevantes": 16.7
+    },
+    {
+      "emocion": "miedo",
+      "n": 1,
+      "pct_relevantes": 16.7
+    }
+  ],
+  "emociones_secundarias": [
+    {
+      "emocion": "ira",
+      "n": 4
+    }
+  ],
+  "tipo_contenido": [
+    {
+      "tipo": "ataque_sin_afirmacion_verificable",
+      "n": 5,
+      "pct_analizados": 83.3
+    },
+    {
+      "tipo": "contra_narrativa",
+      "n": 1,
+      "pct_analizados": 16.7
+    }
+  ],
+  "blancos_tipo": [
+    {
+      "tipo": "candidata",
+      "n": 4
+    },
+    {
+      "tipo": "grupo_colectivo",
+      "n": 1
+    },
+    {
+      "tipo": "figura_publica",
+      "n": 1
+    }
+  ],
+  "blancos_publicos": [
+    {
+      "nombre": "docentes",
+      "n": 1
+    }
+  ],
+  "recursos": [
+    {
+      "recurso": "codigo_o_eufemismo",
+      "n": 4,
+      "pct_relevantes": 66.7
+    },
+    {
+      "recurso": "apelacion_familia_ninos",
+      "n": 1,
+      "pct_relevantes": 16.7
+    },
+    {
+      "recurso": "llamado_a_la_accion",
+      "n": 1,
+      "pct_relevantes": 16.7
+    },
+    {
+      "recurso": "uso_de_audio_viral",
+      "n": 1,
+      "pct_relevantes": 16.7
+    }
+  ],
+  "postura_autor": [
+    {
+      "postura": "promueve",
+      "n": 5
+    },
+    {
+      "postura": "desmiente",
+      "n": 1
+    }
+  ],
+  "confianza": {
+    "media": 6
+  },
+  "respuesta_comentarios": [],
+  "narrativas_por_semana": {
+    "2026-10-19": {
+      "N01": 3,
+      "N05": 1,
+      "N04": 1
+    }
+  },
+  "coordinacion": {
+    "n_senales": 3,
+    "por_tipo": {
+      "texto_casi_identico": 1,
+      "hashtags_identicos": 1,
+      "audio_compartido": 1
+    },
+    "advertencia": "Señales para revisión humana. Patrones similares ocurren de forma orgánica (tendencias, audios virales, plantillas). No constituyen prueba de coordinación ni de automatización."
+  },
+  "metodologia": {
+    "recolecciones": [],
+    "costo_total_usd": 0,
+    "transcripcion": null,
+    "lotes": {
+      "fecha": "2026-11-13T17:55:57-03:00",
+      "fase": "5-analisis",
+      "accion": "lotes_creados",
+      "lotes": 2,
+      "incluidos": 6,
+      "asignados": 6,
+      "muestra": false,
+      "semilla": null,
+      "por_lote": {
+        "lote_1": 3,
+        "lote_2": 3
+      }
+    },
+    "filtro": "(she OR her OR candidate OR teachers OR kids OR \"fact check\") AND NOT recipe"
+  }
+}

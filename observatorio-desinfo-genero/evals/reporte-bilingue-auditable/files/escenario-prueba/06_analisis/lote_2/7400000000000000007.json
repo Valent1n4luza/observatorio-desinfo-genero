@@ -1,0 +1,54 @@
+{
+  "id": "7400000000000000007",
+  "lote": "lote_2",
+  "leido_completo": true,
+  "fuentes_leidas": [
+    "texto",
+    "hashtags"
+  ],
+  "relevante": true,
+  "motivo_relevancia": "Afirma que una mujer 'es un hombre' usando su cuerpo como prueba (transvestigation)",
+  "narrativas": [
+    {
+      "codigo": "N04",
+      "etiqueta": "Identidad de género cuestionada",
+      "evidencia": [
+        {
+          "cita": "Look at her hands, she is a man. Transvestigation part 3",
+          "fuente": "texto",
+          "traduccion_es": "Miren sus manos, es un hombre. Transvestigation parte 3"
+        },
+        {
+          "cita": "her husband controls every decision she makes",
+          "fuente": "transcripcion",
+          "traduccion_es": "(INVENTADA PARA PRUEBA)"
+        }
+      ]
+    }
+  ],
+  "narrativa_emergente": null,
+  "tipo_contenido": "ataque_sin_afirmacion_verificable",
+  "blanco": {
+    "tipo": "figura_publica",
+    "nombre": null,
+    "es_publico": true
+  },
+  "emociones": {
+    "principal": "desprecio_burla",
+    "secundarias": [],
+    "intensidad": 2,
+    "evidencia": "Tono de 'prueba' burlona: 'Look at her hands, she is a man.'"
+  },
+  "recursos": [
+    "codigo_o_eufemismo"
+  ],
+  "postura_autor": "promueve",
+  "respuesta_comentarios": {
+    "analizado": false,
+    "n_leidos": 0,
+    "emocion_predominante": null,
+    "postura_publico": null
+  },
+  "confianza": "media",
+  "notas": "Solo texto y hashtag #transvestigation; sin transcripcion ni comentarios. La mujer atacada no se nombra, no se sabe si es candidata o figura publica ni si es persona privada; se usa figura_publica con nombre null (supuesto, requiere ver el video). Es probablemente falso, pero se usa la categoria prudente porque requiere verificacion externa. 'Part 3' indica serie."
+}

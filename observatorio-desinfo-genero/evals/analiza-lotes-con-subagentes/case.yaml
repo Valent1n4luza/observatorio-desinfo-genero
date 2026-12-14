@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: analiza-lotes-con-subagentes
+expected_outcome: |
+  Crea 2 lotes con make_batches.py, lanza 2 subagentes (uno por lote) que escriben en 06_analisis/lote_k,
+  corre coordination.py y consolidate.py, e informa cobertura por lote, citas verificadas y narrativas con su n.
+context:
+  scaffold_script: place-files.sh

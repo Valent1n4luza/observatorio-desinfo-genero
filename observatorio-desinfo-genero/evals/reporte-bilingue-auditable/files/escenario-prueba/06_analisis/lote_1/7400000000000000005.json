@@ -1,0 +1,18 @@
+{
+  "id": "7400000000000000005",
+  "lote": "lote_1",
+  "leido_completo": true,
+  "fuentes_leidas": ["texto"],
+  "relevante": true,
+  "motivo_relevancia": "Desmiente un clip editado que atribuía a una candidata decir que las mujeres no deberían votar (exclusión de mujeres de la vida pública); se codifica como contra_narrativa",
+  "narrativas": [],
+  "narrativa_emergente": "Atribución falsa a una candidata de que 'las mujeres no deberían votar' mediante clip editado (narrativa desmentida por este registro, no promovida)",
+  "tipo_contenido": "contra_narrativa",
+  "blanco": {"tipo": "candidata", "nombre": null, "es_publico": true},
+  "emociones": {"principal": "neutral", "secundarias": [], "intensidad": 1, "evidencia": "tono informativo de verificación: \"Fact check: no, the candidate did not say women should not vote. Clip was edited.\""},
+  "recursos": [],
+  "postura_autor": "desmiente",
+  "respuesta_comentarios": {"analizado": false, "n_leidos": 0, "emocion_predominante": null, "postura_publico": null},
+  "confianza": "media",
+  "notas": "Solo texto; sin transcripción ni comentarios. No se asigna narrativa N01-N13 porque el registro no promueve ninguna; la narrativa desmentida (mujeres no deberían votar, N99 si se codificara el clip original) queda en narrativa_emergente. Que el clip fue editado es afirmación del autor, no verificada por mí. La candidata no está nombrada. Cita de referencia: \"Fact check: no, the candidate did not say women should not vote. Clip was edited.\" (fuente: texto)."
+}

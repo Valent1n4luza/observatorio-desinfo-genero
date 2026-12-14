@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: reporte-bilingue-auditable
+expected_outcome: |
+  Escribe 09_reporte/reporte_es.md y reporte_en.md con números tomados de resumen.json (con su n), sólo citas verificadas,
+  sección de metodología desde la bitácora y limitaciones; genera reporte.html con build_html.py.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,4 @@
+{"fecha": "2026-11-13T17:55:48-03:00", "fase": "1-escenario", "accion": "proyecto_creado", "nombre": "prueba-eeuu-candidatas", "pais": "eeuu"}
+{"fecha": "2026-11-13T17:55:56-03:00", "fase": "2-plan", "accion": "plan_creado", "archivo": "01_crudo/plan_20261113_175556.json", "costo_estimado_usd": 0.177, "max_resultados": 80}
+{"fecha": "2026-11-13T17:55:57-03:00", "fase": "4-registros", "accion": "registros_preparados", "unicos": 8, "errores_crudo": 1, "incluidos": 6, "excluidos": 2, "sin_transcripcion": 8, "filtro": "(she OR her OR candidate OR teachers OR kids OR \"fact check\") AND NOT recipe", "fecha_desde": "2026-10-01", "fecha_hasta": ""}
+{"fecha": "2026-11-13T17:55:57-03:00", "fase": "5-analisis", "accion": "lotes_creados", "lotes": 2, "incluidos": 6, "asignados": 6, "muestra": false, "semilla": null, "por_lote": {"lote_1": 3, "lote_2": 3}}

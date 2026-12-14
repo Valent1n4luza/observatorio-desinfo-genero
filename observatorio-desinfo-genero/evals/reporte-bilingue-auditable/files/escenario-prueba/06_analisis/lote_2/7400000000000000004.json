@@ -1,0 +1,21 @@
+{
+  "id": "7400000000000000004",
+  "lote": "lote_2",
+  "leido_completo": true,
+  "fuentes_leidas": ["texto", "hashtags"],
+  "relevante": true,
+  "motivo_relevancia": "Presenta la educación escolar sobre género como adoctrinamiento de niños, pánico moral 'ideología de género'",
+  "narrativas": [
+    {"codigo": "N05", "etiqueta": "\"Ideología de género\" y niñez",
+     "evidencia": [{"cita": "Teachers are pushing gender ideology on our kids, wake up parents", "fuente": "texto", "traduccion_es": "Los docentes están imponiendo la ideología de género a nuestros hijos, despierten padres"}]}
+  ],
+  "narrativa_emergente": null,
+  "tipo_contenido": "ataque_sin_afirmacion_verificable",
+  "blanco": {"tipo": "grupo_colectivo", "nombre": "docentes", "es_publico": true},
+  "emociones": {"principal": "miedo", "secundarias": ["ira"], "intensidad": 2, "evidencia": "Llamado de alarma: 'wake up parents'"},
+  "recursos": ["apelacion_familia_ninos", "llamado_a_la_accion", "uso_de_audio_viral"],
+  "postura_autor": "promueve",
+  "respuesta_comentarios": {"analizado": false, "n_leidos": 0, "emocion_predominante": null, "postura_publico": null},
+  "confianza": "media",
+  "notas": "Solo texto y hashtags (#genderideology, #parents); sin transcripcion ni comentarios. Audio 'viral beat' con original=false, se marca uso_de_audio_viral. No hay afirmacion concreta verificable (que docentes, que se ensena), por eso categoria prudente. Llamado a la accion generico ('wake up'), no amenaza."
+}

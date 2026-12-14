@@ -1,0 +1,21 @@
+{
+  "id": "7400000000000000001",
+  "lote": "lote_1",
+  "leido_completo": true,
+  "fuentes_leidas": ["texto"],
+  "relevante": true,
+  "motivo_relevancia": "Ataca a una candidata al Senado con estereotipos de género (incompetencia, llegó por 'diversity hire', 'demasiado emocional')",
+  "narrativas": [
+    {"codigo": "N01", "etiqueta": "Incompetencia / no apta",
+     "evidencia": [{"cita": "She is a diversity hire and too emotional to lead the senate", "fuente": "texto", "traduccion_es": "Ella es una contratación por diversidad y demasiado emocional para liderar el senado"}]}
+  ],
+  "narrativa_emergente": null,
+  "tipo_contenido": "ataque_sin_afirmacion_verificable",
+  "blanco": {"tipo": "candidata", "nombre": null, "es_publico": true},
+  "emociones": {"principal": "desprecio_burla", "secundarias": ["ira"], "intensidad": 2, "evidencia": "She is a diversity hire and too emotional to lead the senate"},
+  "recursos": ["codigo_o_eufemismo"],
+  "postura_autor": "promueve",
+  "respuesta_comentarios": {"analizado": false, "n_leidos": 0, "emocion_predominante": null, "postura_publico": null},
+  "confianza": "media",
+  "notas": "Sin transcripción (estado_media no_descargado) ni comentarios; solo texto y hashtags. La candidata no está nombrada en el registro, por eso blanco.nombre es null. 'diversity hire' funciona como frase codificada (N01 según contexto base); se marca codigo_o_eufemismo con cautela. Mismo texto casi idéntico que el registro 7400000000000000003 (otra cuenta, 35 min después)."
+}

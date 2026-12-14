@@ -1,0 +1,6 @@
+id,url,fecha,plataforma,autor,texto,reproducciones,likes,comentarios
+F001,https://example.com/F001,2026-10-05,ejemplo,cuenta_ficticia_1,"URGENTE: la candidata Elena Rojas dijo que las madres solteras no deberían votar. ¡COMPARTE!",12000,800,95
+F002,https://example.com/F002,2026-10-06,ejemplo,cuenta_ficticia_2,"Elena Rojas es una títere, la puso ahí su marido",4300,210,40
+F003,https://example.com/F003,2026-10-06,ejemplo,cuenta_ficticia_3,"Mañana debate de candidatas a las 20:00. Elena Rojas presentará su plan de salud.",900,35,4
+F004,https://example.com/F004,2026-10-07,ejemplo,cuenta_ficticia_4,"Verificamos: Elena Rojas nunca dijo esa frase sobre las madres solteras. No hay video ni registro.",2100,160,22
+F005,https://example.com/F005,2026-10-07,ejemplo,cuenta_ficticia_5,"Está vieja y loca, que se vaya para la casa",3100,140,61

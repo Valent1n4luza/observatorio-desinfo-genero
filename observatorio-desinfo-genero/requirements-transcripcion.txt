@@ -1,0 +1,4 @@
+# Transcripción local con Whisper. Necesita ffmpeg instalado.
+faster-whisper>=1.0
+numpy
+# Con tarjeta NVIDIA, agrega: pip install nvidia-cublas-cu12 nvidia-cudnn-cu12

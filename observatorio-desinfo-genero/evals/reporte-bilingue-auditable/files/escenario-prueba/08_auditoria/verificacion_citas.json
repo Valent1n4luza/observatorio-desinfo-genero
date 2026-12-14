@@ -1,0 +1,62 @@
+[
+  {
+    "id": "7400000000000000001",
+    "lote": "lote_1",
+    "codigo": "N01",
+    "fuente": "texto",
+    "cita": "She is a diversity hire and too emotional to lead the senate",
+    "traduccion_es": "Ella es una contratación por diversidad y demasiado emocional para liderar el senado",
+    "estado": "verificada",
+    "similitud": 1.0
+  },
+  {
+    "id": "7400000000000000003",
+    "lote": "lote_1",
+    "codigo": "N01",
+    "fuente": "texto",
+    "cita": "she is a diversity hire and too emotional to lead the senate",
+    "traduccion_es": "ella es una contratación por diversidad y demasiado emocional para liderar el senado",
+    "estado": "verificada",
+    "similitud": 1.0
+  },
+  {
+    "id": "7400000000000000002",
+    "lote": "lote_2",
+    "codigo": "N01",
+    "fuente": "texto",
+    "cita": "She is a diversity hire and too emotional to lead the senate!!",
+    "traduccion_es": "Es una contratada por diversidad y demasiado emocional para liderar el senado",
+    "estado": "verificada",
+    "similitud": 1.0
+  },
+  {
+    "id": "7400000000000000004",
+    "lote": "lote_2",
+    "codigo": "N05",
+    "fuente": "texto",
+    "cita": "Teachers are pushing gender ideology on our kids, wake up parents",
+    "traduccion_es": "Los docentes están imponiendo la ideología de género a nuestros hijos, despierten padres",
+    "estado": "verificada",
+    "similitud": 1.0
+  },
+  {
+    "id": "7400000000000000007",
+    "lote": "lote_2",
+    "codigo": "N04",
+    "fuente": "texto",
+    "cita": "Look at her hands, she is a man. Transvestigation part 3",
+    "traduccion_es": "Miren sus manos, es un hombre. Transvestigation parte 3",
+    "estado": "verificada",
+    "similitud": 1.0
+  },
+  {
+    "id": "7400000000000000007",
+    "lote": "lote_2",
+    "codigo": "N04",
+    "fuente": "transcripcion",
+    "cita": "her husband controls every decision she makes",
+    "traduccion_es": "(INVENTADA PARA PRUEBA)",
+    "estado": "no_encontrada",
+    "similitud": 0.29
+  }
+]

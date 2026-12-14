@@ -1,0 +1,9 @@
+{"fecha": "2026-11-13T17:55:48-03:00", "fase": "1-escenario", "accion": "proyecto_creado", "nombre": "prueba-eeuu-candidatas", "pais": "eeuu"}
+{"fecha": "2026-11-13T17:55:56-03:00", "fase": "2-plan", "accion": "plan_creado", "archivo": "01_crudo/plan_20261113_175556.json", "costo_estimado_usd": 0.177, "max_resultados": 80}
+{"fecha": "2026-11-13T17:55:57-03:00", "fase": "4-registros", "accion": "registros_preparados", "unicos": 8, "errores_crudo": 1, "incluidos": 6, "excluidos": 2, "sin_transcripcion": 8, "filtro": "(she OR her OR candidate OR teachers OR kids OR \"fact check\") AND NOT recipe", "fecha_desde": "2026-10-01", "fecha_hasta": ""}
+{"fecha": "2026-11-13T17:55:57-03:00", "fase": "5-analisis", "accion": "lotes_creados", "lotes": 2, "incluidos": 6, "asignados": 6, "muestra": false, "semilla": null, "por_lote": {"lote_1": 3, "lote_2": 3}}
+{"fecha": "2026-11-13T17:57:50-03:00", "fase": "6-consolidacion", "accion": "coordinacion", "senales": {"texto_casi_identico": 1, "hashtags_identicos": 1, "audio_compartido": 1}, "umbrales": {"jaccard": 0.8, "min_cuentas": 3, "ventana_min": 60, "min_rafaga": 5}}
+{"fecha": "2026-11-13T17:57:52-03:00", "fase": "6-consolidacion", "accion": "consolidado", "analizados": 6, "relevantes": 6, "problemas": 0, "citas": 6, "citas_no_encontradas": 1}
+{"fecha": "2026-11-13T17:57:53-03:00", "fase": "6-auditoria", "accion": "muestra_creada", "n": 4, "de": 6, "semilla": 7, "ids": ["7400000000000000002", "7400000000000000003", "7400000000000000004", "7400000000000000007"]}
+{"fecha": "2026-11-13T17:58:02-03:00", "fase": "6-auditoria", "accion": "acuerdo_humano", "acuerdo_relevancia": 100.0, "acuerdo_narrativas": 87.5, "acuerdo_emocion": 100.0, "acuerdo_tipo": 75.0, "revisados": 4}
+{"fecha": "2026-11-13T17:58:03-03:00", "fase": "7-reporte", "accion": "html_generado", "archivo": "09_reporte/reporte.html", "con_texto_es": true, "con_texto_en": false}

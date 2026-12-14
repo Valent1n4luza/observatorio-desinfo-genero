@@ -1,0 +1,15 @@
+{
+  "plataforma": "tiktok",
+  "busquedas": [],
+  "hashtags": [],
+  "perfiles": [],
+  "resultados_por_busqueda": 30,
+  "fecha_desde": "",
+  "fecha_hasta": "",
+  "idiomas_esperados": [],
+  "filtro_booleano": "",
+  "comentarios_por_video": 0,
+  "presupuesto_max_usd": 2.0,
+  "pais_proxy": "",
+  "notas": "busquedas/hashtags/perfiles: cada elemento es una búsqueda separada (OR). filtro_booleano se aplica después, localmente, sobre texto + hashtags + transcripción. Ver references/parametros.md."
+}
