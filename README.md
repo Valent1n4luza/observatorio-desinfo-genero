@@ -1,10 +1,18 @@
-# Observatorio de desinformación de género
+# Observatorio Digital de Desinformación de Género y Elecciones
 
-Una *skill* para [Claude Code](https://claude.com/claude-code) que ayuda a monitorear y analizar desinformación y violencia de género en redes sociales. Cada paso queda registrado, para que otra persona pueda revisarlo y repetirlo.
+Una *skill* para asistentes de inteligencia artificial de código que ayuda a monitorear y analizar desinformación y violencia de género en redes sociales. Cada paso queda registrado, para que otra persona pueda revisarlo y repetirlo.
+
+**Panel con los resultados del primer estudio:** https://observatorio.amaranta.ong
+
+## ¿Qué es una skill?
+
+Es una carpeta con instrucciones y pequeños programas que le enseña a un asistente de IA a hacer un trabajo paso a paso, siempre de la misma forma. Funciona como una receta: tú pides la tarea con tus palabras, y la IA sigue el método, te pide permiso antes de cada fase y deja registro de todo lo que hace.
+
+El formato es abierto: lo leen los asistentes de IA de código que trabajan con skills, como Claude Code. Esta skill se desarrolló y se probó en Claude Code. En otros asistentes debería funcionar, pero algunos pasos, como repartir el trabajo entre varios subagentes, pueden cambiar.
 
 La creó **Valentina Luza Carrión** (ONG Amaranta) como proyecto final del programa LMDP 2026 de Digital Democracy Institute of the Americas (DDIA).
 
-> **In English:** a Claude Code skill for auditable, replicable monitoring of gendered disinformation on social media. The workflow and docs are in Spanish. To install it, copy the `observatorio-desinfo-genero` folder into `~/.claude/skills/`.
+> **In English:** a skill for AI coding assistants for auditable, replicable monitoring of gendered disinformation on social media. The workflow and docs are in Spanish. To install it, copy the `observatorio-desinfo-genero` folder into your assistant's skills folder (in Claude Code, `~/.claude/skills/`).
 
 ## Qué hace
 
@@ -20,7 +28,7 @@ La creó **Valentina Luza Carrión** (ONG Amaranta) como proyecto final del prog
 
 | Qué | Para qué | ¿Obligatorio? |
 |---|---|---|
-| [Claude Code](https://claude.com/claude-code) con una cuenta que lo incluya | Ejecutar la skill | Sí |
+| Un asistente de IA de código que lea skills (probada en [Claude Code](https://claude.com/claude-code)) | Ejecutar la skill | Sí |
 | [Python 3.10 o superior](https://www.python.org/downloads/) | Los scripts | Sí |
 | [ffmpeg](https://ffmpeg.org/download.html) | Sacar el audio de los videos | Solo si vas a transcribir |
 | Cuenta de [Apify](https://apify.com) | Recolectar datos de redes sociales. Tiene costo | No, si usas tus propios datos |
@@ -39,7 +47,7 @@ git clone https://github.com/Valent1n4luza/observatorio-desinfo-genero.git
 
 ### 2. Copia la carpeta a tus skills
 
-Dentro de lo que descargaste hay una carpeta llamada `observatorio-desinfo-genero`, que contiene el archivo `SKILL.md`. Copia **esa carpeta completa** aquí:
+Dentro de lo que descargaste hay una carpeta llamada `observatorio-desinfo-genero`, que contiene el archivo `SKILL.md`. Copia **esa carpeta completa** en la carpeta de skills de tu asistente. En Claude Code es esta:
 
 - **Windows:** `C:\Users\TU-USUARIO\.claude\skills\`
 - **Mac y Linux:** `~/.claude/skills/`
@@ -86,11 +94,11 @@ Te dirá qué está listo y qué falta. Dos avisos pueden aparecer como «FALTA�
 
 ### 6. Úsala
 
-Abre Claude Code y escríbele con tus palabras, por ejemplo:
+Abre tu asistente de IA y escríbele con tus palabras, por ejemplo:
 
 > Quiero monitorear desinformación de género contra candidatas en mi país.
 
-También puedes llamarla directamente con `/observatorio-desinfo-genero`. Claude te irá preguntando y pedirá tu autorización antes de cada fase.
+En Claude Code también puedes llamarla directamente con `/observatorio-desinfo-genero`. El asistente te irá preguntando y pedirá tu autorización antes de cada fase.
 
 ## Pruébala sin gastar
 
@@ -98,7 +106,7 @@ La carpeta [`ejemplo`](ejemplo) trae publicaciones **inventadas**. Pídele a Cla
 
 > Crea un escenario de prueba e importa el archivo ejemplo/publicaciones_ficticias.csv.
 
-Los subagentes consumen el uso de tu plan de Claude, pero no se gasta nada en Apify.
+Los subagentes consumen el uso de tu plan de IA, pero no se gasta nada en Apify.
 
 ## Qué tan replicable es
 
@@ -138,7 +146,7 @@ Los datos del estudio sobre Estados Unidos no están aquí, porque incluyen publ
 
 ## Cómo citar
 
-Luza Carrión, V. (2026). *Observatorio de desinformación de género: skill para Claude Code* [software]. ONG Amaranta. https://github.com/Valent1n4luza/observatorio-desinfo-genero
+Luza Carrión, V. (2026). *Observatorio Digital de Desinformación de Género y Elecciones: skill para asistentes de IA* [software]. ONG Amaranta. https://github.com/Valent1n4luza/observatorio-desinfo-genero
 
 El libro de códigos incluye la violencia vicaria digital: Ananías Soto, C., Vergara, K. y Luza, V. (2026). Violencia vicaria digital en Chile: ¿otra violencia facilitada por tecnología? *ACADEMO*, 13(1). https://doi.org/10.30545/academo.2026.n1.1397
 
